@@ -5,6 +5,10 @@
    页面自己的 <style> 只留「这个页面独有的布局」，不再重复基础样式。
    ============================================================ */
 
+/* 引入思源黑体 */
+
+@import url("https://fonts.googleapis.cn/css2?family=Noto+Sans+SC:wght@400&display=swap");
+
 /* ---------- 0. 自托管字体 ----------
    Roboto Condensed，只用在左侧栏（#top 的 font-family 引用了它）。
 
@@ -59,10 +63,7 @@
 * {
   box-sizing: border-box;
   font-family:
-    -apple-system,
-    "Microsoft YaHei",
-    "Arial",
-    system-ui;
+    -apple-system, "Noto Sans SC", "Microsoft YaHei", "Arial", system-ui;
   /* line-height: 1.5; */
   /* color: #333; */
   /* background:#FFFDFA;
@@ -81,19 +82,18 @@ body {
   flex-direction: column;
   min-height: 100vh;
   color: #333;
-  background: #FFFDFA;
+  background: #fffdfa;
 }
 
-/* ---------- 2. 链接（id数 > class数 >）---------- */ 
+/* ---------- 2. 链接（id数 > class数 >）---------- */
 
-
-a:link{
-  color: inherit;   /* 跟着父元素的 color 走 */
-  text-decoration:none;
+a:link {
+  color: inherit; /* 跟着父元素的 color 走 */
+  text-decoration: none;
 }
 a:visited,
 a:hover {
-  color: inherit;   /* 跟着父元素的 color 走 */
+  color: inherit; /* 跟着父元素的 color 走 */
   text-decoration: underline;
 }
 
@@ -124,12 +124,10 @@ a.post-link:hover {
 
 #email-link,
 #github-link {
-  
 }
 
 #email-link:hover,
 #github-link:hover {
-  
 }
 
 /* ---------- 3. 分割线 ---------- */
@@ -222,7 +220,7 @@ html[data-layout="sidebar"] body {
   width: 225px;
   height: 100vh;
   border-right: 1px solid #e5e5e5;
-  background-color: #FAFAF5;
+  background-color: #fafaf5;
   flex-shrink: 0;
   overflow-y: hidden;
   /* logo 图是 width:250px + margin-left:-29px，右边缘落在 221px，

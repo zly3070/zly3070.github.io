@@ -1,0 +1,25 @@
+{
+  "name": "zly3070_github_io",
+  "version": "1.0.0",
+  "description": "个人站点。手写 HTML/CSS，没有框架，没有 Jekyll（用 `.nojekyll` 关掉）。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zly3070/zly3070.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/zly3070/zly3070.github.io/issues"
+  },
+  "homepage": "https://github.com/zly3070/zly3070.github.io#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  }
+}
