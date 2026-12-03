@@ -1,5 +1,0 @@
-# About me
-
----
-
-Coming soon ...

@@ -1,0 +1,40 @@
+body {
+  color: #ddd;
+  background-color: #222;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 40px;
+  max-width: 1000px;
+}
+
+p {
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+h1 {
+  font-size: 200%;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 150%;
+  line-height: 1.2;
+}
+
+a {
+  color: #607796;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #607796;
+  text-decoration: underline;
+}
+
+.linklist {
+  display: grid;
+  grid-template-columns: 16px auto;
+  align-items: center;
+  column-gap: 6px;
+}
